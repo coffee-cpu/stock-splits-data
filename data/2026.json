@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/year-file.schema.json",
   "year": 2026,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "splits": [
     {
       "symbol": "ABTC",
@@ -1183,6 +1183,16 @@
       "notes": "Nasdaq Trader alert ECA2026-466: effective Jul 7, 2026. New CUSIP G2563P110."
     },
     {
+      "symbol": "CHAI",
+      "name": "Core AI Holdings, Inc.",
+      "date": "2026-11-30",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-877",
+      "notes": "Nasdaq Trader alert ECA2026-877: effective Nov 30, 2026. New CUSIP 21874X106."
+    },
+    {
       "symbol": "CHGA",
       "name": "Change Agents Corporation",
       "date": "2026-08-31",
@@ -2307,6 +2317,16 @@
       "ratioOld": 250
     },
     {
+      "symbol": "GDHG",
+      "name": "Golden Heaven Group Holdings Ltd.",
+      "date": "2026-11-30",
+      "ratioNew": 1,
+      "ratioOld": 80,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-878",
+      "notes": "Nasdaq Trader alert ECA2026-878: share consolidation effective Nov 30, 2026; par value $0.00001 to $0.0008. New CUSIP G3959D158."
+    },
+    {
       "symbol": "GDXD",
       "name": "MicroSectors Gold Miners -3X Inverse Leveraged ETNs",
       "date": "2026-02-09",
@@ -3024,6 +3044,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-714",
       "notes": "Nasdaq Trader alert ECA2026-714: effective Oct 6, 2026. New CUSIP G71399110."
+    },
+    {
+      "symbol": "ITP",
+      "name": "IT Tech Packaging, Inc.",
+      "date": "2026-11-23",
+      "ratioNew": 1,
+      "ratioOld": 40,
+      "exchange": "NYSE American",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001358190/000121390026123183/ea0313148-8k_ittech.htm",
+      "notes": "Certificate of amendment effective 9:00 a.m. ET Nov 20, 2026; split-adjusted trading at open Nov 23, 2026. New CUSIP 46527C308. Board approval Nov 10, 2026."
     },
     {
       "symbol": "ITXP",
@@ -3905,6 +3935,16 @@
       "notes": "Effective Jan 26, 2026. Split-adjusted trading began Jan 26, 2026. Reduced Class A ordinary shares from ~242.3M to ~1.2M.",
       "ratioNew": 1,
       "ratioOld": 200
+    },
+    {
+      "symbol": "MTEN",
+      "name": "Mingteng International Corporation Inc.",
+      "date": "2026-11-30",
+      "ratioNew": 1,
+      "ratioOld": 5,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-879",
+      "notes": "Nasdaq Trader alert ECA2026-879: share consolidation effective Nov 30, 2026; par value $0.00005 to $0.00025. New CUSIP G6S85D125."
     },
     {
       "symbol": "MTYY",
