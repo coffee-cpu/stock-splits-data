@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/year-file.schema.json",
   "year": 2026,
-  "updated": "2026-11-23",
+  "updated": "2026-12-15",
   "splits": [
     {
       "symbol": "ABTC",
@@ -13,6 +13,16 @@
       "exchange": "NASDAQ",
       "source": "https://abtc.com/news-and-insights/american-bitcoin-announces-effective-date-of-reverse-stock-split",
       "notes": "Approved at annual meeting Jun 22, 2026. Effective 5:00 PM ET Jul 2; split-adjusted trading began Jul 6, 2026. New CUSIP 02462A203. Class A shares reduced from ~1.09B to ~73M."
+    },
+    {
+      "symbol": "ABTS",
+      "name": "Abits Group Inc.",
+      "date": "2026-12-07",
+      "ratioNew": 1,
+      "ratioOld": 22,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-904",
+      "notes": "Nasdaq Trader alert ECA2026-904: effective Dec 7, 2026. New CUSIP G6S34K121."
     },
     {
       "symbol": "ADGM",
@@ -152,6 +162,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-397",
       "notes": "Nasdaq Trader alert ECA2026-397: effective Jun 12, 2026. New CUSIP 019170208."
+    },
+    {
+      "symbol": "AIFC",
+      "name": "AI Financial Corporation",
+      "date": "2026-12-10",
+      "ratioNew": 1,
+      "ratioOld": 40,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-915",
+      "notes": "Nasdaq Trader alert ECA2026-915: effective Dec 10, 2026. New CUSIP 47089W203."
     },
     {
       "symbol": "AIFU",
@@ -354,6 +374,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-142",
       "notes": "Nasdaq Trader alert ECA2026-142: effective Mar 10, 2026. New CUSIP 46152A536."
+    },
+    {
+      "symbol": "APRE",
+      "name": "Aprea Therapeutics, Inc.",
+      "date": "2026-12-08",
+      "ratioNew": 1,
+      "ratioOld": 8,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-906",
+      "notes": "Nasdaq Trader alert ECA2026-906: effective Dec 8, 2026. New CUSIP 03836J300."
     },
     {
       "symbol": "APUS",
@@ -667,6 +697,16 @@
       "notes": "Nasdaq Trader alert ECA2026-752: effective Oct 26, 2026. Reverse split of the American Depositary Shares (ADS ratio change). New CUSIP 59564R864."
     },
     {
+      "symbol": "BGL",
+      "name": "Blue Gold Limited",
+      "date": "2026-12-15",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-934",
+      "notes": "Nasdaq Trader alert ECA2026-934: effective Dec 15, 2026, with par value change. New CUSIP G1331C120."
+    },
+    {
       "symbol": "BGM",
       "name": "BGM Group Ltd",
       "date": "2026-10-01",
@@ -800,6 +840,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-282",
       "notes": "Nasdaq Trader alert ECA2026-282: effective Apr 30, 2026. New CUSIP 09060C606."
+    },
+    {
+      "symbol": "BLNK",
+      "name": "Blink Energy Co.",
+      "date": "2026-12-11",
+      "ratioNew": 1,
+      "ratioOld": 30,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-923",
+      "notes": "Nasdaq Trader alert ECA2026-923: effective Dec 11, 2026. New CUSIP 09354A209."
     },
     {
       "symbol": "BMGL",
@@ -1163,6 +1213,16 @@
       "notes": "Nasdaq Trader alert ECA2026-230: effective Apr 13, 2026. New CUSIP 150964302."
     },
     {
+      "symbol": "CENN",
+      "name": "Cenntro Inc.",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 25,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-927",
+      "notes": "Nasdaq Trader alert ECA2026-927: effective Dec 14, 2026. New CUSIP 150964401."
+    },
+    {
       "symbol": "CETX",
       "name": "Cemtrex Inc.",
       "date": "2026-06-05",
@@ -1171,6 +1231,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-381",
       "notes": "Nasdaq Trader alert ECA2026-381: effective Jun 5, 2026. New CUSIP 15130G865."
+    },
+    {
+      "symbol": "CETX",
+      "name": "Cemtrex, Inc.",
+      "date": "2026-12-11",
+      "ratioNew": 1,
+      "ratioOld": 6,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-918",
+      "notes": "Nasdaq Trader alert ECA2026-918: effective Dec 11, 2026. New CUSIP 15130G857."
     },
     {
       "symbol": "CGTL",
@@ -1211,6 +1281,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-304",
       "notes": "Nasdaq Trader alert ECA2026-304: effective May 7, 2026. New CUSIP G2104U115."
+    },
+    {
+      "symbol": "CIGL",
+      "name": "Concorde International Group Ltd.",
+      "date": "2026-12-07",
+      "ratioNew": 1,
+      "ratioOld": 15,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-898",
+      "notes": "Nasdaq Trader alert ECA2026-898: effective Dec 7, 2026, with par value change. New CUSIP G2452S209."
     },
     {
       "symbol": "CIIT",
@@ -1564,6 +1644,16 @@
       "notes": "Also Nasdaq Trader alert ECA2026-610. Effective Aug 28, 2026. New CUSIP 95758L404."
     },
     {
+      "symbol": "CYPH",
+      "name": "Cypherpunk Technologies Inc.",
+      "date": "2026-12-11",
+      "ratioNew": 1,
+      "ratioOld": 10,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-924",
+      "notes": "Nasdaq Trader alert ECA2026-924: effective Dec 11, 2026. New CUSIP 52187K309."
+    },
+    {
       "symbol": "DAIC",
       "name": "CID HoldCo, Inc.",
       "date": "2026-06-01",
@@ -1663,6 +1753,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-275",
       "notes": "Nasdaq Trader alert ECA2026-275: effective Apr 28, 2026. New CUSIP G28687112."
+    },
+    {
+      "symbol": "DGNX",
+      "name": "Diginex Limited",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 10,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-928",
+      "notes": "Nasdaq Trader alert ECA2026-928: effective Dec 14, 2026, with par value change. New CUSIP G28687120."
     },
     {
       "symbol": "DJTU",
@@ -2176,6 +2276,16 @@
       "notes": "Nasdaq Trader alert ECA2026-725: effective Oct 13, 2026. New CUSIP G5225N126."
     },
     {
+      "symbol": "FMND",
+      "name": "Formind Group Inc.",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 30,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-925",
+      "notes": "Formerly RYET (Ruanyun Edai Technology Inc.). Nasdaq Trader alert ECA2026-925: effective Dec 14, 2026, with name, symbol and par value change and reclassification to Class A Ordinary Shares. New CUSIP G7710T204."
+    },
+    {
       "symbol": "FNGD",
       "name": "MicroSectors FANG+ Index -3X Inverse Leveraged ETNs",
       "date": "2026-02-09",
@@ -2214,6 +2324,16 @@
       "notes": "Israel-based. Third reverse split in ~3 years (1:10 Apr 2023, 1:7 Aug 2025, 1:3 Feb 2026). Shares adjusted after closing bell Feb 25.",
       "ratioNew": 1,
       "ratioOld": 3
+    },
+    {
+      "symbol": "FRSX",
+      "name": "Foresight Autonomous Holdings Ltd.",
+      "date": "2026-12-07",
+      "ratioNew": 1,
+      "ratioOld": 10,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-899",
+      "notes": "ADS reverse split; ADS ratio changed from 1:90 to 1:900 ordinary shares. Nasdaq Trader alert ECA2026-899: effective Dec 7, 2026. New CUSIP 345523500."
     },
     {
       "symbol": "FTEL",
@@ -2385,6 +2505,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-675",
       "notes": "Nasdaq Trader alert ECA2026-675: effective Sep 28, 2026. New CUSIP G3514S161."
+    },
+    {
+      "symbol": "GMHS",
+      "name": "Gamehaus Holdings Inc.",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 10,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-926",
+      "notes": "Nasdaq Trader alert ECA2026-926: effective Dec 14, 2026, with par value change. New CUSIP G3731B116."
     },
     {
       "symbol": "GMM",
@@ -2704,6 +2834,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-165",
       "notes": "Nasdaq Trader alert ECA2026-165: effective Mar 19, 2026. New CUSIP 88636Y409."
+    },
+    {
+      "symbol": "HPAI",
+      "name": "Helport AI Limited",
+      "date": "2026-12-11",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-921",
+      "notes": "Nasdaq Trader alert ECA2026-921: effective Dec 11, 2026, with par value change. New CUSIP G4R52R129."
     },
     {
       "symbol": "HTCR",
@@ -3146,6 +3286,16 @@
       "notes": "Nasdaq Trader alert ECA2026-364: effective Jun 1, 2026. New CUSIP G7396L137."
     },
     {
+      "symbol": "JDZG",
+      "name": "JIADE LIMITED",
+      "date": "2026-12-11",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-920",
+      "notes": "Nasdaq Trader alert ECA2026-920: effective Dec 11, 2026, with par value change. New CUSIP G7396L145."
+    },
+    {
       "symbol": "JEM",
       "name": "707 Cayman Holdings Limited",
       "date": "2026-04-13",
@@ -3383,6 +3533,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-422",
       "notes": "Nasdaq Trader alert ECA2026-422: effective Jun 22, 2026. New CUSIP 51255A201."
+    },
+    {
+      "symbol": "LABT",
+      "name": "Lakewood-Amedex Biotherapeutics Inc.",
+      "date": "2026-12-07",
+      "ratioNew": 2,
+      "ratioOld": 35,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-905",
+      "notes": "1-for-17.5 reverse split. Nasdaq Trader alert ECA2026-905: effective Dec 7, 2026. New CUSIP 51255A300."
     },
     {
       "symbol": "LBGJ",
@@ -3964,6 +4124,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-566",
       "notes": "Nasdaq Trader alert ECA2026-566: effective Aug 13, 2026. New CUSIP 62844N505."
+    },
+    {
+      "symbol": "MYSZ",
+      "name": "My Size, Inc.",
+      "date": "2026-12-11",
+      "ratioNew": 20,
+      "ratioOld": 53,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-919",
+      "notes": "1-for-2.65 reverse split. Nasdaq Trader alert ECA2026-919: effective Dec 11, 2026. New CUSIP 62844N604."
     },
     {
       "symbol": "NAKA",
@@ -4577,6 +4747,16 @@
       "ratioOld": 30
     },
     {
+      "symbol": "PCSA",
+      "name": "Processa Pharmaceuticals, Inc.",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 9,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-929",
+      "notes": "Nasdaq Trader alert ECA2026-929: effective Dec 14, 2026. New CUSIP 74275C502."
+    },
+    {
       "symbol": "PEVM",
       "name": "Phoenix Motor Inc.",
       "date": "2026-02-17",
@@ -4746,6 +4926,16 @@
       "notes": "Stockholders approved May 11, 2026; board set ratio same day. Certificate of Amendment filed May 21; effective 11:59 p.m. ET May 25, 2026. New CUSIP 14427M206.",
       "ratioNew": 1,
       "ratioOld": 10
+    },
+    {
+      "symbol": "PRZO",
+      "name": "ParaZero Technologies Ltd.",
+      "date": "2026-12-09",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-909",
+      "notes": "Nasdaq Trader alert ECA2026-909: effective Dec 9, 2026, with par value change. New CUSIP M7S13T128."
     },
     {
       "symbol": "PSQH",
@@ -5429,6 +5619,16 @@
       "notes": "Effective prior to market open May 28, 2026. CUSIP changed 74349Y647 -> 74350P386.",
       "ratioNew": 1,
       "ratioOld": 5
+    },
+    {
+      "symbol": "SLTE",
+      "name": "Slate Medicines, Inc.",
+      "date": "2026-12-15",
+      "ratioNew": 1,
+      "ratioOld": 30,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-932",
+      "notes": "Formerly FULC (Fulcrum Therapeutics, Inc.). Reverse split in connection with merger closing Dec 14, 2026; name, symbol and CUSIP change. Nasdaq Trader alert ECA2026-932: effective Dec 15, 2026. New CUSIP 83104H103."
     },
     {
       "symbol": "SLXN",
@@ -6332,6 +6532,16 @@
       "notes": "Nasdaq Trader alert ECA2026-705: effective Oct 5, 2026. New CUSIP 92852R700."
     },
     {
+      "symbol": "VIVS",
+      "name": "VivoSim Labs, Inc.",
+      "date": "2026-12-07",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-902",
+      "notes": "Nasdaq Trader alert ECA2026-902: effective Dec 7, 2026. New CUSIP 68620A401."
+    },
+    {
       "symbol": "VMAR",
       "name": "Vision Marine Technologies Inc.",
       "date": "2026-01-14",
@@ -6440,6 +6650,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-667",
       "notes": "Nasdaq Trader alert ECA2026-667: effective Sep 22, 2026. New CUSIP 927950204."
+    },
+    {
+      "symbol": "VWAV",
+      "name": "VisionWave Holdings, Inc.",
+      "date": "2026-12-07",
+      "ratioNew": 1,
+      "ratioOld": 200,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-903",
+      "notes": "Nasdaq Trader alert ECA2026-903: effective Dec 7, 2026. New CUSIP 927950303."
     },
     {
       "symbol": "WCT",
@@ -6795,6 +7015,16 @@
       "notes": "Nasdaq Trader alert ECA2026-477: effective Jul 10, 2026. New CUSIP G81237136."
     },
     {
+      "symbol": "YMAT",
+      "name": "J-Star Holding Co., Ltd.",
+      "date": "2026-12-07",
+      "ratioNew": 1,
+      "ratioOld": 10,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-900",
+      "notes": "Nasdaq Trader alert ECA2026-900: effective Dec 7, 2026, with par value change. New CUSIP G81237144."
+    },
+    {
       "symbol": "YMT",
       "name": "Yimutian Inc.",
       "date": "2026-05-18",
@@ -6923,6 +7153,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-699",
       "notes": "Nasdaq Trader alert ECA2026-699: effective Oct 2, 2026. New CUSIP G9897X156."
+    },
+    {
+      "symbol": "ZCMD",
+      "name": "Zhongchao Inc.",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 83,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-930",
+      "notes": "Nasdaq Trader alert ECA2026-930: effective Dec 14, 2026, with par value change. New CUSIP G9897X164."
     },
     {
       "symbol": "ZDAI",
