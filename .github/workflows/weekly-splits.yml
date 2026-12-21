@@ -34,6 +34,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0  # full history, to merge main into an open PR's branch
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
@@ -44,11 +46,31 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Create branch
+      # If an earlier weekly PR is still open, add this week's splits to it instead of
+      # opening another: separate PRs repeat its entries and all change "updated", so
+      # they conflict. The agent then skips the open PR's splits like any existing ones.
+      - name: Create or reuse branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          BRANCH_NAME="auto/splits-$(date +%Y%m%d)-${GITHUB_RUN_ID}"
-          git checkout -b "$BRANCH_NAME"
-          echo "BRANCH_NAME=$BRANCH_NAME" >> "$GITHUB_ENV"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          OPEN_BRANCH=$(gh pr list --state open --base main --author "app/github-actions" \
+            --json headRefName,createdAt \
+            --jq '[.[] | select(.headRefName | startswith("auto/splits-"))] | sort_by(.createdAt) | last | .headRefName // empty')
+          if [ -n "$OPEN_BRANCH" ]; then
+            git fetch origin "$OPEN_BRANCH"
+            git checkout -b "$OPEN_BRANCH" FETCH_HEAD
+            # Keep the PR mergeable; if main conflicts, leave that to the reviewer.
+            git merge --no-edit origin/main || { git merge --abort; echo "::warning::$OPEN_BRANCH conflicts with main"; }
+            echo "EXISTING_PR=true" >> "$GITHUB_ENV"
+            echo "::notice::Adding to the open PR on $OPEN_BRANCH"
+          else
+            OPEN_BRANCH="auto/splits-$(date +%Y%m%d)-${GITHUB_RUN_ID}"
+            git checkout -b "$OPEN_BRANCH"
+            echo "EXISTING_PR=false" >> "$GITHUB_ENV"
+          fi
+          echo "BRANCH_NAME=$OPEN_BRANCH" >> "$GITHUB_ENV"
 
       # Nasdaq reverse splits, ADS ratio changes and ETF splits are announced in
       # sequentially numbered Nasdaq Trader alerts. Collect the recent split-related
@@ -155,8 +177,6 @@ jobs:
       - name: Commit and push
         if: steps.changes.outputs.has_changes == 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
           git commit -m "Add stock splits for $TIME_RANGE" \
             -m "Automated weekly update via SEC EDGAR research." \
@@ -168,11 +188,15 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          CHANGES=$(git diff HEAD~1 --stat -- data/ | tail -1)
+          CHANGES=$(git diff origin/main...HEAD --stat -- data/ | tail -1)
           {
             echo "## Summary"
             echo
-            echo "Automated weekly stock splits update for **$TIME_RANGE**, researched from SEC EDGAR filings and exchange notices."
+            if [ "$EXISTING_PR" = "true" ]; then
+              echo "Automated weekly stock splits updates, collected here until this PR is merged. Latest run: **$TIME_RANGE** on $(date -u +%Y-%m-%d). Researched from SEC EDGAR filings and exchange notices."
+            else
+              echo "Automated weekly stock splits update for **$TIME_RANGE**, researched from SEC EDGAR filings and exchange notices."
+            fi
             echo
             echo "**Changes:** $CHANGES"
             echo
@@ -187,9 +211,13 @@ jobs:
             echo
             echo "🤖 Generated with [Claude Code](https://claude.com/claude-code)"
           } > "$RUNNER_TEMP/pr-body.md"
-          gh pr create \
-            --title "Add stock splits for $TIME_RANGE" \
-            --body-file "$RUNNER_TEMP/pr-body.md"
+          if [ "$EXISTING_PR" = "true" ]; then
+            gh pr edit "$BRANCH_NAME" --title "Add stock splits (weekly updates)" --body-file "$RUNNER_TEMP/pr-body.md"
+          else
+            gh pr create \
+              --title "Add stock splits for $TIME_RANGE" \
+              --body-file "$RUNNER_TEMP/pr-body.md"
+          fi
           # PRs opened with GITHUB_TOKEN don't trigger pull_request workflows,
           # but workflow_dispatch is allowed; its check run lands on the head commit
           # and satisfies the required "validate" check.
