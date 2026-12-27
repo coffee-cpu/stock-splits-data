@@ -567,6 +567,16 @@
       "notes": "Nasdaq Trader alert ECA2026-846: effective Nov 23, 2026; announced as 1-for-13.9. New CUSIP 05072K503."
     },
     {
+      "symbol": "AVRX",
+      "name": "Avere Therapeutics, Inc.",
+      "date": "2026-12-14",
+      "ratioNew": 1,
+      "ratioOld": 3,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-933",
+      "notes": "Formerly NXTC (NextCure, Inc.). Nasdaq Trader alert ECA2026-933: 1-for-3 share exchange effective Dec 14, 2026 with name/symbol change following merger with Avere Therapeutics (closed Dec 11, 2026). New CUSIP 65343E306."
+    },
+    {
       "symbol": "AVX",
       "name": "AVAX One Technology Ltd.",
       "date": "2026-06-15",
