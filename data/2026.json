@@ -1,8 +1,18 @@
 {
   "$schema": "../schema/year-file.schema.json",
   "year": 2026,
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "splits": [
+    {
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc.",
+      "date": "2026-12-22",
+      "ratioNew": 1,
+      "ratioOld": 30,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-965",
+      "notes": "Formerly Boundless Bio (BOLD). Reverse split with merger name/symbol change. New CUSIP 10170A209."
+    },
     {
       "symbol": "ABTC",
       "name": "American Bitcoin Corp.",
@@ -23,6 +33,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-904",
       "notes": "Nasdaq Trader alert ECA2026-904: effective Dec 7, 2026. New CUSIP G6S34K121."
+    },
+    {
+      "symbol": "ADBT",
+      "name": "Advasa Holdings, Inc.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 100,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-982",
+      "notes": "New CUSIP 00783R202."
     },
     {
       "symbol": "ADGM",
@@ -2215,6 +2235,16 @@
       "notes": "Nasdaq Trader alert ECA2026-763: effective Oct 27, 2026. New CUSIP M4130Y205."
     },
     {
+      "symbol": "ENLV",
+      "name": "Enlivex Ltd.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 5,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-972",
+      "notes": "Par value change NIS 96.00 to NIS 480.00. New CUSIP M4130Y189."
+    },
+    {
       "symbol": "EPOW",
       "name": "E-Power Inc.",
       "date": "2026-09-18",
@@ -2446,6 +2476,16 @@
       "notes": "Nasdaq Trader alert ECA2026-298: effective May 5, 2026. New CUSIP 88340C115."
     },
     {
+      "symbol": "FLD",
+      "name": "Fold Holdings, Inc.",
+      "date": "2026-12-23",
+      "ratioNew": 1,
+      "ratioOld": 25,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-967",
+      "notes": "Class A common stock. New CUSIP 29103K308."
+    },
+    {
       "symbol": "FMFC",
       "name": "Kandal M Venture Limited",
       "date": "2026-10-13",
@@ -2494,6 +2534,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-735",
       "notes": "Nasdaq Trader alert ECA2026-735: effective Oct 19, 2026. New CUSIP G51413170."
+    },
+    {
+      "symbol": "FRGT",
+      "name": "Freight Technologies, Inc.",
+      "date": "2026-12-22",
+      "ratioNew": 4,
+      "ratioOld": 15,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-963",
+      "notes": "1-for-3.75 reverse split of ordinary shares, expressed as 4:15. New CUSIP G51413188."
     },
     {
       "symbol": "FRSX",
@@ -3194,6 +3244,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-681",
       "notes": "Nasdaq Trader alert ECA2026-681: effective Sep 28, 2026. Reverse split of the American Depositary Shares (ADS ratio change). New CUSIP 45257L207."
+    },
+    {
+      "symbol": "IMTE",
+      "name": "Integrated Media Technology Limited",
+      "date": "2026-12-22",
+      "ratioNew": 1,
+      "ratioOld": 6,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-964",
+      "notes": "New CUSIP Q49376132."
     },
     {
       "symbol": "IMUX",
@@ -4367,6 +4427,16 @@
       "notes": "Nasdaq Trader alert ECA2026-879: effective Nov 30, 2026. New CUSIP G6S85D125."
     },
     {
+      "symbol": "MTXL",
+      "name": "Eos SENOLYTIX, Inc.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 8,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-983",
+      "notes": "Formerly Pulmatrix (PULM). Reverse split immediately before merger, with name/symbol change. New CUSIP 74584P509."
+    },
+    {
       "symbol": "MTYY",
       "name": "GraniteShares YieldBoost MSTR ETF",
       "date": "2026-06-02",
@@ -4604,6 +4674,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-875",
       "notes": "Nasdaq Trader alert ECA2026-875: effective Nov 30, 2026. New CUSIP G0544E808."
+    },
+    {
+      "symbol": "NIVF",
+      "name": "NewGen Global Limited",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 200,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-975",
+      "notes": "Class A ordinary shares. New CUSIP G0544E881."
     },
     {
       "symbol": "NIXX",
@@ -6151,6 +6231,16 @@
       "notes": "Reverse split of 1-for-2.8 (5 new for 14 old) per Nasdaq alert Nov 5, 2026. New CUSIP G8267K505."
     },
     {
+      "symbol": "SMX",
+      "name": "SMX (Security Matters) Public Limited Company",
+      "date": "2026-12-28",
+      "ratioNew": 500000,
+      "ratioOld": 1868683,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-981",
+      "notes": "1-for-3.737366 reverse split, expressed as 500000:1868683. New CUSIP G8267K224."
+    },
+    {
       "symbol": "SMXT",
       "name": "Solarmax Technology Inc.",
       "date": "2026-08-13",
@@ -6290,6 +6380,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-840",
       "notes": "Nasdaq Trader alert ECA2026-840: effective Nov 23, 2026. New CUSIP 50172T608."
+    },
+    {
+      "symbol": "SRTM",
+      "name": "Stratum Holdings Corp.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-974",
+      "notes": "New CUSIP 50172T707."
     },
     {
       "symbol": "SRXH",
@@ -6473,6 +6573,16 @@
       "notes": "Nasdaq Trader alert ECA2026-370: effective Jun 1, 2026. New CUSIP 104813308."
     },
     {
+      "symbol": "TCRX",
+      "name": "TScan Therapeutics, Inc.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 50,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-977",
+      "notes": "New CUSIP 89854M200."
+    },
+    {
       "symbol": "TDIC",
       "name": "Dreamland Limited",
       "date": "2026-04-20",
@@ -6501,6 +6611,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-260",
       "notes": "Nasdaq Trader alert ECA2026-260: effective Apr 24, 2026. Reverse split of the American Depositary Shares (ADS ratio change). New CUSIP 89616X205."
+    },
+    {
+      "symbol": "TDTH",
+      "name": "Trident Digital Tech Holdings Ltd",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 100,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-973",
+      "notes": "Class B ordinary shares; par value change $0.0024 to $0.24. New CUSIP G90475123."
     },
     {
       "symbol": "TECS",
@@ -6620,6 +6740,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-257",
       "notes": "Nasdaq Trader alert ECA2026-257: effective Apr 22, 2026. Reverse split of the American Depositary Shares (ADS ratio change). New CUSIP 89977P205."
+    },
+    {
+      "symbol": "TRAW",
+      "name": "Traws Pharma, Inc.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 15,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-979",
+      "notes": "New CUSIP 68232V876."
     },
     {
       "symbol": "TRIB",
@@ -7122,6 +7252,16 @@
       "notes": "Nasdaq Trader alert ECA2026-165: effective Mar 19, 2026. New CUSIP 88636Y300."
     },
     {
+      "symbol": "VTGN",
+      "name": "Vistagen Therapeutics, Inc.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 30,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-976",
+      "notes": "New CUSIP 92840H509."
+    },
+    {
       "symbol": "VUG",
       "name": "Vanguard Growth ETF",
       "date": "2026-04-21",
@@ -7474,6 +7614,16 @@
       "notes": "Ratio set under range approved by stockholders Aug 5, 2026. Certificate filed in Nevada Nov 3. Effective 12:01 AM ET Nov 5, 2026; split-adjusted trading began that day. New CUSIP 90137F806. Shares reduced from 31,949,758 to ~550,858."
     },
     {
+      "symbol": "XXII",
+      "name": "22nd Century Group, Inc.",
+      "date": "2026-12-23",
+      "ratioNew": 1,
+      "ratioOld": 10,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-968",
+      "notes": "New CUSIP 90137F889."
+    },
+    {
       "symbol": "YAAS",
       "name": "Youxin Technology Ltd",
       "date": "2026-07-30",
@@ -7565,6 +7715,16 @@
       "notes": "Nasdaq Trader alert ECA2026-823: effective Nov 16, 2026. Reverse split of the American Depositary Shares (ADS ratio change). New CUSIP 985915404."
     },
     {
+      "symbol": "YOUL",
+      "name": "Youlife Group Inc.",
+      "date": "2026-12-28",
+      "ratioNew": 1,
+      "ratioOld": 20,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-978",
+      "notes": "ADS reverse split with ADS ratio change from 1:1 to 1:20 ordinary shares. New CUSIP 98743K200."
+    },
+    {
       "symbol": "YXT",
       "name": "YXT.COM Group Holding Limited",
       "date": "2026-07-14",
@@ -7623,6 +7783,16 @@
       "exchange": "NASDAQ",
       "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-719",
       "notes": "Nasdaq Trader alert ECA2026-719: effective Oct 12, 2026. New CUSIP G989MC114."
+    },
+    {
+      "symbol": "ZBAO",
+      "name": "Zhibao Technology Inc.",
+      "date": "2026-12-22",
+      "ratioNew": 1,
+      "ratioOld": 30,
+      "exchange": "NASDAQ",
+      "source": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-966",
+      "notes": "Class A ordinary shares; par value change $0.005 to $0.15. New CUSIP G989MC122."
     },
     {
       "symbol": "ZCMD",
